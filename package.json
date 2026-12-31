@@ -49,7 +49,7 @@
     "eslint": "^10.4.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-astro": "^1.7.0",
-    "markdownlint-cli2": "^0.23.3",
+    "markdownlint-cli2": "^0.25.0",
     "prettier": "^3.8.3",
     "prettier-plugin-astro": "^0.14.1",
     "tsx": "^4.20.0",
@@ -60,5 +60,10 @@
   "bundleDependencies": [
     "yaml",
     "dotenv"
-  ]
+  ],
+  "overrides": {
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0",
+    "katex": "^0.18.2"
+  }
 }
