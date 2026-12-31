@@ -22,8 +22,8 @@
     "build:site": "astro build",
     "prebuild:cli": "node --input-type=module -e \"import { rm } from 'node:fs/promises'; await rm('dist-cli', { recursive: true, force: true });\"",
     "build:cli": "tsc -p tsconfig.cli.json",
-    "format": "prettier --write . && markdownlint-cli2 --fix \"**/*.md\" \"#node_modules\"",
-    "format:check": "prettier --check . && markdownlint-cli2 \"**/*.md\" \"#node_modules\"",
+    "format": "prettier --write . && markdownlint-cli2 --fix \"**/*.md\" \"#node_modules\" \"#CHANGELOG.md\"",
+    "format:check": "prettier --check . && markdownlint-cli2 \"**/*.md\" \"#node_modules\" \"#CHANGELOG.md\"",
     "lint": "eslint .",
     "link": "npm run build:cli && npm link",
     "check": "npm run format:check && npm run lint && npm run test && npm run build",
@@ -49,7 +49,7 @@
     "eslint": "^10.4.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-astro": "^1.7.0",
-    "markdownlint-cli2": "^0.23.3",
+    "markdownlint-cli2": "^0.25.0",
     "prettier": "^3.8.3",
     "prettier-plugin-astro": "^0.14.1",
     "tsx": "^4.20.0",
@@ -60,5 +60,10 @@
   "bundleDependencies": [
     "yaml",
     "dotenv"
-  ]
+  ],
+  "overrides": {
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0",
+    "katex": "^0.18.2"
+  }
 }
